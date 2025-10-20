@@ -35,8 +35,8 @@ public:
 };
 
 Hash* DoAuthentication();
-BOOL GenServerContext (BYTE *pIn, DWORD cbIn, BYTE *pOut, DWORD *pcbOut, BOOL *pfDone, BOOL fNewCredential, CredHandle *hcred, struct _SecHandle *hctxt);
-BOOL GenClientContext (BYTE *pIn, DWORD cbIn, BYTE *pOut, DWORD *pcbOut, BOOL *pfDone, SEC_CHAR *pszTarget, CredHandle *hCred, struct _SecHandle *hCtxt);
+BOOL GenServerContext(BYTE* pIn, DWORD cbIn, BYTE* pOut, DWORD* pcbOut, BOOL* pfDone, BOOL fNewCredential, CredHandle* hcred, struct _SecHandle* hctxt);
+BOOL GenClientContext(BYTE* pIn, DWORD cbIn, BYTE* pOut, DWORD* pcbOut, BOOL* pfDone, SEC_CHAR* pszTarget, CredHandle* hCred, struct _SecHandle* hCtxt);
 
 
 #endif

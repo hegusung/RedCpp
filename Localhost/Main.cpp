@@ -391,19 +391,20 @@ void test_spawn()
 
 int main()
 {
-	
+	/*
 	getSystemInfo();
 	
 	printf("\n==========================================\n\n");
 
 	screenshot("screenshot.png");
-	/*
+	*/
+	
 	printf("\n==========================================\n\n");
 
 	getSelfHash();
 
 	printf("\n==========================================\n\n");
-	*/
+
 	//listProcesses();
 	/*
 	printf("\n==========================================\n\n");
